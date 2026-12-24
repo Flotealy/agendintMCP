@@ -1,0 +1,38 @@
+# Secrets / environment (NEVER commit .env!)
+.env
+.env.*
+!.env.example
+
+# Local persistent cache
+.cache/
+
+# Python / uv / virtual environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.Python
+
+# Testing & linting
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Exports / temp files
+*.ics
+*.log
+*.tmp
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
